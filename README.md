@@ -13,7 +13,6 @@ https://www.loom.com/share/42cfa84ab20e4a5fa6b300ddd45b4bcd
 ```
 EMAIL=your_email_here
 PASSWORD=your_password_here
-TOKEN=
 ```
 2. Install the required Python libraries:
 ```bash
