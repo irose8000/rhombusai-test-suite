@@ -1,0 +1,5 @@
+pytest
+pytest-playwright
+pandas
+requests
+python-dotenv
